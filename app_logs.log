@@ -1,0 +1,196 @@
+2025-11-19 23:19:39 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-19 23:19:39 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-19 23:19:39 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-19 23:19:39 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-19 23:19:39 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-19 23:53:58 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-19 23:53:58 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-19 23:53:59 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-19 23:53:59 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-19 23:53:59 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-19 23:59:51 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-19 23:59:51 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-19 23:59:51 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-19 23:59:51 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-19 23:59:51 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:00:19 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:00:19 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:00:19 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:00:19 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:00:19 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:00:22 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:00:22 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:00:22 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:00:22 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:00:22 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:00:37 [main] INFO  Main - >>> Програма запускається...
+2025-11-20 00:00:37 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:00:42 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:02:02 [main] INFO  service.DeviceManager - Користувач додав новий прилад: Самсунг
+2025-11-20 00:04:36 [main] INFO  service.DeviceManager - Користувач додав новий прилад: Настільна
+2025-11-20 00:05:37 [main] INFO  service.DeviceManager - Користувач додав новий прилад: Електро
+2025-11-20 00:06:45 [main] INFO  service.DeviceManager - Користувач видалив прилад: Настільна
+2025-11-20 00:08:16 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: appliances.dat
+2025-11-20 00:09:01 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:09:01 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:09:02 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:09:02 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:09:02 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:10:31 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:10:31 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:10:31 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:10:31 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:10:31 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:14:06 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:14:06 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:14:06 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:14:06 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:14:06 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:18:30 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:18:31 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:18:31 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:18:31 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:18:31 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:24:44 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:24:44 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:24:44 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:24:44 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:24:44 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 00:46:29 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 00:46:29 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 00:46:29 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 00:46:29 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 00:46:29 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 02:13:13 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 02:13:13 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 02:13:13 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 02:13:13 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 02:13:13 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 02:35:12 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 02:35:12 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 02:35:12 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 02:35:12 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 02:35:12 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:17:59 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:17:59 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:17:59 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:17:59 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:17:59 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:38:40 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:38:40 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:38:40 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:38:41 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:38:41 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:39:57 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:39:57 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:39:57 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:39:57 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:39:57 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:40:20 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:40:20 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:40:20 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:40:20 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:40:20 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:41:43 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:41:43 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:41:44 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:41:44 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:41:44 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 17:51:47 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-20 17:51:47 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-20 17:51:47 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-20 17:51:47 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-20 17:51:47 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-20 21:54:48 [main] INFO  Main - >>> Програма запускається...
+2025-11-20 21:54:48 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: appliances.dat
+2025-11-20 21:55:12 [main] INFO  service.DeviceManager - Користувач додав новий прилад: TestFridge
+2025-11-20 21:56:22 [main] INFO  service.DeviceManager - Користувач видалив прилад: TestFridge
+2025-11-20 21:56:28 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: appliances.dat
+2025-11-20 22:02:18 [main] INFO  Main - >>> Програма запускається...
+2025-11-20 22:02:18 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-23 20:38:41 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-23 20:38:41 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-23 20:38:42 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-23 20:38:42 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-23 20:38:42 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-23 20:58:44 [main] DEBUG service.DeviceManager - Запущено алгоритм сортування приладів.
+2025-11-23 20:58:44 [main] DEBUG service.DeviceManager - Початок розрахунку сумарної потужності.
+2025-11-23 20:58:44 [main] INFO  service.DeviceManager - Розрахована сумарна потужність: 0 Вт
+2025-11-23 20:58:44 [main] DEBUG service.DeviceManager - Початок розрахунку сумарної потужності.
+2025-11-23 20:58:44 [main] INFO  service.DeviceManager - Розрахована сумарна потужність: 200 Вт
+2025-11-23 20:58:44 [main] INFO  service.DeviceManager - Користувач додав новий прилад: NewFridge
+2025-11-23 20:58:44 [main] INFO  service.DeviceManager - Користувач видалив прилад: Fridge1
+2025-11-23 20:58:44 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: test_data.dat
+2025-11-23 20:58:44 [main] INFO  persistence.FileManager - Дані успішно завантажено з файлу: test_data.dat
+2025-11-23 20:58:44 [main] WARN  persistence.FileManager - Файл збереження не знайдено. Буде створено новий.
+2025-11-23 20:59:02 [main] INFO  Main - >>> Програма запускається...
+2025-11-23 20:59:02 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:00:39 [main] INFO  Main - >>> Програма запускається...
+2025-11-25 00:00:39 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:15:05 [main] INFO  Main - >>> Програма запускається...
+2025-11-25 00:15:05 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:15:10 [main] DEBUG service.DeviceManager - Запущено алгоритм сортування приладів.
+2025-11-25 00:15:10 [main] WARN  service.DeviceManager - Спроба сортування порожнього списку.
+2025-11-25 00:25:00 [main] WARN  service.DeviceManager - Користувач ввів некоректні дані (не число) при очікуванні int.
+2025-11-25 00:28:14 [main] INFO  Main - >>> Програма запускається...
+2025-11-25 00:28:14 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:29:03 [main] INFO  Main - >>> Програма запускається...
+2025-11-25 00:29:03 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:29:20 [main] DEBUG service.DeviceManager - Запущено алгоритм сортування приладів.
+2025-11-25 00:29:20 [main] WARN  service.DeviceManager - Спроба сортування порожнього списку.
+2025-11-25 00:30:04 [main] WARN  service.DeviceManager - Користувач ввів некоректні дані (не число) при очікуванні int.
+2025-11-25 00:31:42 [main] INFO  service.DeviceManager - Користувач додав новий прилад: Холодильник
+2025-11-25 00:35:05 [main] INFO  Main - >>> Програма запускається...
+2025-11-25 00:35:05 [main] ERROR persistence.FileManager - Критична помилка при завантаженні даних!
+java.io.StreamCorruptedException: invalid stream header: D09FD0A0
+	at java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:911) ~[?:?]
+	at java.io.ObjectInputStream.<init>(ObjectInputStream.java:350) ~[?:?]
+	at persistence.FileManager.loadData(FileManager.java:32) [lab5pp/:?]
+	at service.DeviceManager.loadData(DeviceManager.java:41) [lab5pp/:?]
+	at service.DeviceManager.<init>(DeviceManager.java:34) [lab5pp/:?]
+	at Main.main(Main.java:19) [lab5pp/:?]
+2025-11-25 00:35:13 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: appliances.dat
+2025-11-25 00:36:23 [main] INFO  service.DeviceManager - Користувач додав новий прилад: Холодильник 1
+2025-11-25 00:36:33 [main] INFO  persistence.FileManager - Дані успішно збережено у файл: appliances.dat
